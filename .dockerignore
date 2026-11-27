@@ -1,0 +1,11 @@
+.git
+.github
+*.md
+*.pkl
+*.npz
+*.zst
+*.tar
+*.log
+*.env
+.*token*
+.*key*
