@@ -45,5 +45,5 @@ jobs:
           push: true
           provenance: false
           tags: |
-            ghcr.io/muliphein/mahjax-runtime:cu128-jax0121
+            ghcr.io/muliphein/mahjax-runtime:cu128-torch213-jax0121
             ghcr.io/muliphein/mahjax-runtime:latest
